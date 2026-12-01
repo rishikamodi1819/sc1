@@ -93,7 +93,9 @@ http://127.0.0.1:8000/docs
 Screenshots of API testing in Postman and MongoDB request logging are included in the project.
 
 ## AI Assistance
-AI tools were used for guidance, troubleshooting and development assistance during this project. Public conversation links will be added here.
 
+ChatGPT was used as an AI assistant during the development of this project for guidance, debugging, API development, documentation, and testing support.
+
+- [ChatGPT Project Development Conversation](https://chatgpt.com/share/6b0e87e4-df4c-83ec-ad0d-25fe4d61ac1e)
 ## Author
 Rishika Modi
