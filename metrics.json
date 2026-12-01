@@ -1,0 +1,13 @@
+{
+    "algorithm": "LinearRegression",
+    "features": [
+        "area_sqft",
+        "bedrooms",
+        "bathrooms",
+        "age_years"
+    ],
+    "target": "price_lakhs",
+    "mae": 2.1636,
+    "rmse": 2.7204,
+    "r2_score": 0.9956
+}
