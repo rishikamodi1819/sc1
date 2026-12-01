@@ -1,0 +1,104 @@
+{
+  "info": {
+    "_postman_id": "09a3e006-f3bd-451f-b20f-1d4794142fe3",
+    "name": "House Price Prediction API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60433915",
+    "_collection_link": "https://go.postman.co/collection/60433915-09a3e006-f3bd-451f-b20f-1d4794142fe3?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Predict House Price - Valid Input",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"area_sqft\": 1350,\r\n  \"bedrooms\": 3,\r\n  \"bathrooms\": 2,\r\n  \"age_years\": 3\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/v1/predict/house-price",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "predict",
+            "house-price"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Model Info",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/v1/predict/model-info",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "predict",
+            "model-info"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Predict House Price - Invalid Input",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"area_sqft\": 100,\r\n  \"bedrooms\": 3,\r\n  \"bathrooms\": 2,\r\n  \"age_years\": 3\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/v1/predict/house-price",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "predict",
+            "house-price"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
